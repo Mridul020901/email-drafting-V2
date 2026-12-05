@@ -1,0 +1,5 @@
+2026-12-05 22:13:36,827 INFO email_agent.agent: Email drafting agent initialized.
+2026-12-05 22:14:07,531 INFO email_agent.agent: Email drafting agent initialized.
+2026-12-05 22:14:18,539 INFO email_agent.agent: Email drafting agent initialized.
+2026-12-05 22:15:58,126 INFO email_agent.agent: Draft generation started.
+2026-12-05 22:16:03,272 INFO email_agent.agent: Draft generation completed.
