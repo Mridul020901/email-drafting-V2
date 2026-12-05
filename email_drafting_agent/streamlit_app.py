@@ -7,7 +7,7 @@ from email_agent.logging_config import configure_logging
 
 configure_logging()
 
-st.set_page_config(page_title="Email drafting agent", page_icon="E")
+st.set_page_config(page_title="Email Drafting Agent", page_icon="E")
 
 st.title("Email drafting agent")
 st.caption("Describe an email or ask for a revision.")
